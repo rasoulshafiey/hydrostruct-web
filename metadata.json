@@ -1,0 +1,8 @@
+{
+  "name": "HydroStruct AI",
+  "description": "An intelligent application for analyzing hydraulic structures. Users can upload an image of a structure (like a dam, weir, or gabion) to automatically identify its characteristics and receive a detailed technical and operational analysis report.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "prompt": ""
+}
